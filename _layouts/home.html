@@ -42,6 +42,6 @@ layout: default
   </div></section>
   <section class="hm-sec"><div class="hm-wrap hm-split">
     <h2>{{ H.faq_h }}</h2>
-    <div class="hm-faq">{% for f in T.faq %}<details{% if forloop.first %} open{% endif %}><summary><h3>{{ f[0] }}</h3>{% include icon.html n='chevron-down' %}</summary><p>{% include fill.html s=f[1] %}</p></details>{% endfor %}</div>
+    <div class="hm-faq">{% for f in T.faq %}{% assign answer = f[1] %}<details{% if forloop.first %} open{% endif %}><summary><h3>{{ f[0] }}</h3>{% include icon.html n='chevron-down' %}</summary><p>{% include fill.html s=answer %}</p></details>{% endfor %}</div>
   </div></section>
 </main>

@@ -4,7 +4,7 @@ url: https://kwy404.github.io
 baseurl: /how-to-get-merged
 repository: kwy404/how-to-get-merged
 author: kwy404
-asset_version: "97b9893c52"
+asset_version: "9998cf5c02"
 markdown: kramdown
 kramdown:
   input: GFM

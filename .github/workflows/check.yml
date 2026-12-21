@@ -21,26 +21,45 @@ jobs:
         run: python3 scripts/sync.py && git diff --exit-code
   site:
     runs-on: ubuntu-24.04
-    timeout-minutes: 25
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/jekyll-build-pages@v1
         with:
           source: ./
           destination: ./_site
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: _site
+          retention-days: 1
+  browsers:
+    needs: site
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [checks, chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: site
+          path: _site
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - name: Install browsers
+      - name: Install the browser
         run: |
           mkdir -p /tmp/ci && cp .github/shots/shots.mjs /tmp/ci/ && cd /tmp/ci
           npm i --no-save --no-audit --no-fund playwright@1.52 axe-core@4.10 >/dev/null
-          npx playwright install --with-deps chromium webkit >/dev/null
+          npx playwright install --with-deps ${{ matrix.part == 'webkit' && 'webkit' || 'chromium' }} >/dev/null
       - name: Screenshots, overflow, console, links, contrast and forced dark mode
-        run: cd /tmp/ci && node shots.mjs "$GITHUB_WORKSPACE/_site" "$GITHUB_WORKSPACE/_data/langs.json"
+        run: cd /tmp/ci && node shots.mjs "$GITHUB_WORKSPACE/_site" "$GITHUB_WORKSPACE/_data/langs.json" ${{ matrix.part }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: shots
+          name: shots-${{ matrix.part }}
           path: /tmp/ci/out/
           retention-days: 7

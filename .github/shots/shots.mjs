@@ -4,7 +4,7 @@ import fs from 'node:fs'
 import http from 'node:http'
 import path from 'node:path'
 
-const [site, langsFile] = process.argv.slice(2)
+const [site, langsFile, part] = process.argv.slice(2) // part: checks, chromium or webkit
 const langs = JSON.parse(fs.readFileSync(langsFile, 'utf8'))
 const BASE = '/how-to-get-merged/'
 const bad = []
@@ -27,6 +27,7 @@ const server = http.createServer((q, r) => {
 const HOST = 'http://localhost:8080'
 
 // Static checks on every page.
+if (part === 'checks') {
 const pages = []
 ;(function walk(d) {
   for (const n of fs.readdirSync(d)) {
@@ -61,6 +62,7 @@ for (const f of pages) {
   }
 }
 notes.push(`${pages.length} pages`)
+}
 
 const sample = ['', 'guide/choose-an-open-source-project/', 'guide/find-issues-to-work-on/', 'case-studies/', 'checklist/', 'templates/']
 const rest = ['guide/why-was-my-pull-request-rejected/', 'guide/fix-failing-ci-checks/', 'glossary/', 'first-merges/', 'contributing/', 'using-ai/', 'what-not-to-do/']
@@ -76,9 +78,9 @@ const overflow = async (p, tag) => {
   if (r[0] > r[1]) bad.push(`${tag}: width ${r[0]} over ${r[1]} ${r[2]}`)
 }
 
-for (const [engine, type] of [['chromium', chromium], ['webkit', webkit]]) {
+for (const [engine, type] of [['chromium', chromium], ['webkit', webkit]].filter(e => e[0] === part)) {
   const b = await type.launch()
-  for (const width of [320, 360, 768, 1440, 2560]) {
+  await Promise.all([320, 360, 768, 1440, 2560].map(async width => {
     const p = await b.newPage({ viewport: { width, height: 800 } })
     watch(p, `${engine} ${width}`)
     for (const l of langs) for (const s of l.code === 'en' ? [...sample, ...rest] : sample) {
@@ -86,8 +88,8 @@ for (const [engine, type] of [['chromium', chromium], ['webkit', webkit]]) {
       await overflow(p, `${engine} ${width} ${l.path + s || 'home'}`)
     }
     await p.close()
-  }
-  for (const colorScheme of ['dark', 'light']) for (const width of engine === 'chromium' ? [360, 390, 768, 1440] : [390]) {
+  }))
+  await Promise.all(['dark', 'light'].flatMap(c => (engine === 'chromium' ? [360, 390, 768, 1440] : [390]).map(w => [c, w])).map(async ([colorScheme, width]) => {
     const p = await b.newPage({ viewport: { width, height: width < 800 ? 800 : 900 }, colorScheme })
     for (const l of langs) {
       if (l.code !== 'en' && width !== 390 && width !== 1440) continue
@@ -99,10 +101,11 @@ for (const [engine, type] of [['chromium', chromium], ['webkit', webkit]]) {
       }
     }
     await p.close()
-  }
+  }))
   await b.close()
 }
 
+if (part === 'checks') {
 // Contrast and accessibility.
 const b = await chromium.launch()
 const axe = fs.readFileSync('node_modules/axe-core/axe.min.js', 'utf8')
@@ -190,6 +193,7 @@ await b.close()
     if (px.some(v => v < 200)) bad.push(`forced dark mode changed the light theme: ${px}`)
   }
   await f.close()
+}
 }
 server.close()
 const text = [...notes, ...(bad.length ? [...new Set(bad)] : ['no problems'])].join('\n')
