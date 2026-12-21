@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-**English** · [Português](translations/pt-BR/templates.md)
+**English** · [Português](translations/pt-BR/templates.md) · [Español](translations/es/templates.md)
 
 <!-- nav:end -->
 

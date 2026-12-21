@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-**English** · [Português](../translations/pt-BR/guide/06-write-a-pull-request-description.md)
+**English** · [Português](../translations/pt-BR/guide/06-write-a-pull-request-description.md) · [Español](../translations/es/guide/06-write-a-pull-request-description.md)
 
 <!-- nav:end -->
 

@@ -8,5 +8,10 @@
   "code": "pt-BR",
   "name": "Português",
   "path": "pt-br/"
+ },
+ {
+  "code": "es",
+  "name": "Español",
+  "path": "es/"
  }
 ]

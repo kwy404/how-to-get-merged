@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-[English](../../../guide/07-respond-to-code-review.md) · **Português**
+[English](../../../guide/07-respond-to-code-review.md) · **Português** · [Español](../../es/guide/07-respond-to-code-review.md)
 
 <!-- nav:end -->
 

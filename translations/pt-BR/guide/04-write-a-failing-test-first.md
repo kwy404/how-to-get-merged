@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-[English](../../../guide/04-write-a-failing-test-first.md) · **Português**
+[English](../../../guide/04-write-a-failing-test-first.md) · **Português** · [Español](../../es/guide/04-write-a-failing-test-first.md)
 
 <!-- nav:end -->
 

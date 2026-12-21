@@ -23,7 +23,7 @@ layout: default
   <section class="hm-sec" id="cases" v-data="cases()"><div class="hm-wrap">
     <div class="hm-split hm-split-end"><h2>{{ H.cases_h }}</h2><p class="hm-sub">{{ H.cases_p }}</p></div>
     <div class="hm-filter hm-js flex flex-wrap items-center gap-2" role="group" aria-label="{{ H.type_c }}">
-      {% assign types = 'all,fix,feat,docs,test,perf,types' | split: ',' %}{% for t in types %}<button class="hm-chip" type="button" @click="type = '{{ t }}'" :aria-pressed="String(type === '{{ t }}')">{% if t == 'all' %}{{ U.all }}{% else %}{{ T.types[t] }}{% endif %}</button>{% endfor %}
+      {% assign types = 'all,fix,feat,docs,test,perf,types' | split: ',' %}{% for t in types %}<button class="hm-chip" type="button" @click="type = '{{ t }}'" aria-pressed="{% if t == 'all' %}true{% else %}false{% endif %}" :aria-pressed="String(type === '{{ t }}')">{% if t == 'all' %}{{ U.all }}{% else %}{{ T.types[t] }}{% endif %}</button>{% endfor %}
       <details class="hm-pop hm-pop-l" v-data="pop()" @click.outside="shut($el)" @keydown.escape="shut($el, true)"><summary class="hm-chip"><span v-text="project || '{{ U.all_projects }}'">{{ U.all_projects }}</span>{% include icon.html n='chevron-down' %}</summary>
         <ul class="hm-menu"><li><button type="button" @click="pick(''); shut($el)">{{ U.all_projects }}</button></li>{% assign seen = '' %}{% for c in site.data.cases %}{% assign r = c.repo | split: '/' | last %}{% unless seen contains r %}{% assign seen = seen | append: ' ' | append: r %}<li><button type="button" @click="pick('{{ r }}'); shut($el)">{{ r }}</button></li>{% endunless %}{% endfor %}</ul></details>
       <span class="hm-count" aria-live="polite" v-text="label()"></span>

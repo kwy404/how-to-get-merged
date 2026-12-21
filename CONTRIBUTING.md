@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-**English** · [Português](translations/pt-BR/CONTRIBUTING.md)
+**English** · [Português](translations/pt-BR/CONTRIBUTING.md) · [Español](translations/es/CONTRIBUTING.md)
 
 <!-- nav:end -->
 

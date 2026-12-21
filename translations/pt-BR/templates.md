@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-[English](../../templates.md) · **Português**
+[English](../../templates.md) · **Português** · [Español](../es/templates.md)
 
 <!-- nav:end -->
 

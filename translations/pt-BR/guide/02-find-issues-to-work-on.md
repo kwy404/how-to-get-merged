@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-[English](../../../guide/02-find-issues-to-work-on.md) · **Português**
+[English](../../../guide/02-find-issues-to-work-on.md) · **Português** · [Español](../../es/guide/02-find-issues-to-work-on.md)
 
 <!-- nav:end -->
 

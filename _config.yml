@@ -4,7 +4,7 @@ url: https://kwy404.github.io
 baseurl: /how-to-get-merged
 repository: kwy404/how-to-get-merged
 author: kwy404
-asset_version: "66f1c9ff42"
+asset_version: "796ac5a82e"
 markdown: kramdown
 kramdown:
   input: GFM
@@ -32,6 +32,8 @@ include:
   - CONTRIBUTING.md
   - translations/pt-BR/README.md
   - translations/pt-BR/CONTRIBUTING.md
+  - translations/es/README.md
+  - translations/es/CONTRIBUTING.md
 exclude:
   - scripts
   - LICENSE
@@ -609,3 +611,288 @@ defaults:
         width: 1280
         height: 640
         alt: "Uma branch sai da linha principal, passa por quatro verificações e volta com um brilho"
+  - scope:
+      path: "translations/es/README.md"
+    values:
+      layout: home
+      title: "Cómo lograr que acepten tu pull request: guía práctica"
+      description: "Aprende cómo lograr que acepten tu pull request: 10 capítulos, plantillas y 18 casos de estudio de pull requests reales."
+      lang: es
+      key: home
+      group: start
+      permalink: "/es/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Una rama sale de la línea principal, pasa cuatro comprobaciones y vuelve a unirse con un brillo"
+  - scope:
+      path: "translations/es/guide/01-choose-an-open-source-project.md"
+    values:
+      layout: doc
+      title: "Cómo elegir un proyecto open source para contribuir"
+      description: "Tres comprobaciones para elegir un proyecto open source: lo usas, acepta trabajo de fuera y puedes ejecutar sus tests."
+      lang: es
+      key: c01
+      group: guide
+      permalink: "/es/guide/choose-an-open-source-project/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Una rama sale de la línea principal, pasa cuatro comprobaciones y vuelve a unirse con un brillo"
+  - scope:
+      path: "translations/es/guide/02-find-issues-to-work-on.md"
+    values:
+      layout: doc
+      title: "Cómo encontrar issues para contribuir"
+      description: "Filtros de búsqueda de GitHub y cuatro lugares donde se esconden los bugs reales, además de docs, tests, rendimiento y tipos."
+      lang: es
+      key: c02
+      group: guide
+      permalink: "/es/guide/find-issues-to-work-on/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Una rama sale de la línea principal, pasa cuatro comprobaciones y vuelve a unirse con un brillo"
+  - scope:
+      path: "translations/es/guide/03-reproduce-a-bug.md"
+    values:
+      layout: doc
+      title: "Cómo reproducir un bug, paso a paso"
+      description: "Reproduce el bug en la rama principal, reduce el ejemplo, encuentra la causa y escribe un informe que cualquiera pueda ejecutar."
+      lang: es
+      key: c03
+      group: guide
+      permalink: "/es/guide/reproduce-a-bug/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Una rama sale de la línea principal, pasa cuatro comprobaciones y vuelve a unirse con un brillo"
+  - scope:
+      path: "translations/es/guide/04-write-a-failing-test-first.md"
+    values:
+      layout: doc
+      title: "Cómo escribir primero un test que falla"
+      description: "Escribe un test que falle antes del arreglo y pase después. Comandos, ejemplos de pull requests aceptados y qué hacer sin tests."
+      lang: es
+      key: c04
+      group: guide
+      permalink: "/es/guide/write-a-failing-test-first/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Una rama sale de la línea principal, pasa cuatro comprobaciones y vuelve a unirse con un brillo"
+  - scope:
+      path: "translations/es/guide/05-keep-pull-requests-small.md"
+    values:
+      layout: doc
+      title: "¿Qué tamaño debe tener un pull request?"
+      description: "El pull request mediano de esta guía cambia 21 líneas. Cómo mantener el cambio pequeño, limpiar el diff y dividir un trabajo grande."
+      lang: es
+      key: c05
+      group: guide
+      permalink: "/es/guide/keep-pull-requests-small/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Una rama sale de la línea principal, pasa cuatro comprobaciones y vuelve a unirse con un brillo"
+  - scope:
+      path: "translations/es/guide/06-write-a-pull-request-description.md"
+    values:
+      layout: doc
+      title: "Cómo escribir la descripción de un pull request"
+      description: "Problema, causa, cambio y prueba: cómo escribir un título y una descripción que quien revisa entienda en cinco minutos."
+      lang: es
+      key: c06
+      group: guide
+      permalink: "/es/guide/write-a-pull-request-description/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Una rama sale de la línea principal, pasa cuatro comprobaciones y vuelve a unirse con un brillo"
+  - scope:
+      path: "translations/es/guide/07-respond-to-code-review.md"
+    values:
+      layout: doc
+      title: "Cómo responder a los comentarios de code review"
+      description: "Qué responder cuando la revisión tiene razón, cuando no estás de acuerdo y cuando dos personas piden cosas distintas."
+      lang: es
+      key: c07
+      group: guide
+      permalink: "/es/guide/respond-to-code-review/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Una rama sale de la línea principal, pasa cuatro comprobaciones y vuelve a unirse con un brillo"
+  - scope:
+      path: "translations/es/guide/08-fix-failing-ci-checks.md"
+    values:
+      layout: doc
+      title: "¿Por qué falla el CI de mi pull request?"
+      description: "Los cuatro motivos por los que falla el CI de un pull request, cómo leer el log y qué hacer si el test también está roto en main."
+      lang: es
+      key: c08
+      group: guide
+      permalink: "/es/guide/fix-failing-ci-checks/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Una rama sale de la línea principal, pasa cuatro comprobaciones y vuelve a unirse con un brillo"
+  - scope:
+      path: "translations/es/guide/09-why-was-my-pull-request-rejected.md"
+    values:
+      layout: doc
+      title: "¿Por qué rechazaron mi pull request?"
+      description: "Una tabla con los motivos habituales por los que se rechaza o ignora un pull request, qué hacer en cada caso y cuánto esperar."
+      lang: es
+      key: c09
+      group: guide
+      permalink: "/es/guide/why-was-my-pull-request-rejected/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Una rama sale de la línea principal, pasa cuatro comprobaciones y vuelve a unirse con un brillo"
+  - scope:
+      path: "translations/es/guide/10-build-an-open-source-reputation.md"
+    values:
+      layout: doc
+      title: "Cómo construir reputación en open source"
+      description: "Cómo construir reputación en open source con trabajo útil y constante, y cómo mostrar pull requests aceptados en tu currículum."
+      lang: es
+      key: c10
+      group: guide
+      permalink: "/es/guide/build-an-open-source-reputation/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Una rama sale de la línea principal, pasa cuatro comprobaciones y vuelve a unirse con un brillo"
+  - scope:
+      path: "translations/es/case-studies.md"
+    values:
+      layout: doc
+      title: "Ejemplos de pull request: 18 casos de estudio reales"
+      description: "18 ejemplos de pull requests aceptados: arreglos, funciones, docs, tests, tipos y rendimiento, con la prueba y la lección."
+      lang: es
+      key: cases
+      group: tools
+      permalink: "/es/case-studies/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Una rama sale de la línea principal, pasa cuatro comprobaciones y vuelve a unirse con un brillo"
+  - scope:
+      path: "translations/es/checklist.md"
+    values:
+      layout: doc
+      title: "Checklist de pull request: antes de abrirlo"
+      description: "Una checklist de pull request en una página: antes del código, el cambio, la prueba, la descripción y qué hacer después de abrirlo."
+      lang: es
+      key: checklist
+      group: tools
+      permalink: "/es/checklist/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Una rama sale de la línea principal, pasa cuatro comprobaciones y vuelve a unirse con un brillo"
+  - scope:
+      path: "translations/es/templates.md"
+    values:
+      layout: doc
+      title: "Plantilla de pull request para copiar"
+      description: "Plantillas listas para copiar: descripción de pull request, cambio en docs, función nueva, pedir una issue y responder a la revisión."
+      lang: es
+      key: templates
+      group: tools
+      permalink: "/es/templates/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Una rama sale de la línea principal, pasa cuatro comprobaciones y vuelve a unirse con un brillo"
+  - scope:
+      path: "translations/es/glossary.md"
+    values:
+      layout: doc
+      title: "Glosario open source: LGTM, nit, rebase"
+      description: "Qué significan LGTM, nit, PTAL, squash, rebase, CLA y otras palabras de los pull requests y el code review, en una línea cada una."
+      lang: es
+      key: glossary
+      group: tools
+      permalink: "/es/glossary/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Una rama sale de la línea principal, pasa cuatro comprobaciones y vuelve a unirse con un brillo"
+  - scope:
+      path: "translations/es/what-not-to-do.md"
+    values:
+      layout: doc
+      title: "Errores al contribuir a open source"
+      description: "Qué no hacer en open source: demasiados pull requests a la vez, ruido, caza de erratas, menciones insistentes y duplicados."
+      lang: es
+      key: mistakes
+      group: tools
+      permalink: "/es/what-not-to-do/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Una rama sale de la línea principal, pasa cuatro comprobaciones y vuelve a unirse con un brillo"
+  - scope:
+      path: "translations/es/using-ai.md"
+    values:
+      layout: doc
+      title: "¿Puedo usar IA para contribuir a open source?"
+      description: "Cuándo se aceptan los pull requests hechos con ayuda de IA, cómo avisar y qué comprobar antes de enviar una línea generada."
+      lang: es
+      key: ai
+      group: tools
+      permalink: "/es/using-ai/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Una rama sale de la línea principal, pasa cuatro comprobaciones y vuelve a unirse con un brillo"
+  - scope:
+      path: "translations/es/first-merges.md"
+    values:
+      layout: doc
+      title: "Tu primera contribución open source: un reto"
+      description: "Haz tu primera contribución open source con un reto de siete pasos y luego añade tu primer merge a la lista de la comunidad."
+      lang: es
+      key: first
+      group: community
+      permalink: "/es/first-merges/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Una rama sale de la línea principal, pasa cuatro comprobaciones y vuelve a unirse con un brillo"
+  - scope:
+      path: "translations/es/CONTRIBUTING.md"
+    values:
+      layout: doc
+      title: "Cómo contribuir a esta guía"
+      description: "Cómo corregir, traducir o ampliar esta guía sobre pull requests: dónde están los archivos, las reglas y los scripts que hay que ejecutar."
+      lang: es
+      key: contributing
+      group: community
+      permalink: "/es/contributing/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Una rama sale de la línea principal, pasa cuatro comprobaciones y vuelve a unirse con un brillo"

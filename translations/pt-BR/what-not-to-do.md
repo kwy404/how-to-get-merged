@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-[English](../../what-not-to-do.md) · **Português**
+[English](../../what-not-to-do.md) · **Português** · [Español](../es/what-not-to-do.md)
 
 <!-- nav:end -->
 

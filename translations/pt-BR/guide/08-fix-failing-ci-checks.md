@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-[English](../../../guide/08-fix-failing-ci-checks.md) · **Português**
+[English](../../../guide/08-fix-failing-ci-checks.md) · **Português** · [Español](../../es/guide/08-fix-failing-ci-checks.md)
 
 <!-- nav:end -->
 

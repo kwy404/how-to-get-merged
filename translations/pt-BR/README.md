@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-[English](../../README.md) · **Português**
+[English](../../README.md) · **Português** · [Español](../es/README.md)
 
 <!-- nav:end -->
 
