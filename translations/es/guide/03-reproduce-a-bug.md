@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-[English](../../../guide/03-reproduce-a-bug.md) · [Português](../../pt-BR/guide/03-reproduce-a-bug.md) · **Español**
+[English](../../../guide/03-reproduce-a-bug.md) · [Português](../../pt-BR/guide/03-reproduce-a-bug.md) · **Español** · [日本語](../../ja/guide/03-reproduce-a-bug.md)
 
 <!-- nav:end -->
 

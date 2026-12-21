@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-[English](../../../guide/09-why-was-my-pull-request-rejected.md) · [Português](../../pt-BR/guide/09-why-was-my-pull-request-rejected.md) · **Español**
+[English](../../../guide/09-why-was-my-pull-request-rejected.md) · [Português](../../pt-BR/guide/09-why-was-my-pull-request-rejected.md) · **Español** · [日本語](../../ja/guide/09-why-was-my-pull-request-rejected.md)
 
 <!-- nav:end -->
 

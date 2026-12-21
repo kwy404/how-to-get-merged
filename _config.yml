@@ -4,7 +4,7 @@ url: https://kwy404.github.io
 baseurl: /how-to-get-merged
 repository: kwy404/how-to-get-merged
 author: kwy404
-asset_version: "796ac5a82e"
+asset_version: "20ab7dfead"
 markdown: kramdown
 kramdown:
   input: GFM
@@ -34,6 +34,8 @@ include:
   - translations/pt-BR/CONTRIBUTING.md
   - translations/es/README.md
   - translations/es/CONTRIBUTING.md
+  - translations/ja/README.md
+  - translations/ja/CONTRIBUTING.md
 exclude:
   - scripts
   - LICENSE
@@ -896,3 +898,288 @@ defaults:
         width: 1280
         height: 640
         alt: "Una rama sale de la línea principal, pasa cuatro comprobaciones y vuelve a unirse con un brillo"
+  - scope:
+      path: "translations/ja/README.md"
+    values:
+      layout: home
+      title: "プルリクエストをマージしてもらう方法: 実践ガイド"
+      description: "プルリクエストをマージしてもらう方法を、10 の章、テンプレート、実際にマージされた 18 の事例で学べるガイドです。"
+      lang: ja
+      key: home
+      group: start
+      permalink: "/ja/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "メインの線から分かれた枝が 4 つのチェックを通り、光とともに合流する様子"
+  - scope:
+      path: "translations/ja/guide/01-choose-an-open-source-project.md"
+    values:
+      layout: doc
+      title: "貢献する OSS プロジェクトの選び方"
+      description: "最初のプルリクエストを送る OSS プロジェクトの選び方。自分が使っている、外部の変更を受け入れている、テストを動かせる、の 3 点を確かめます。"
+      lang: ja
+      key: c01
+      group: guide
+      permalink: "/ja/guide/choose-an-open-source-project/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "メインの線から分かれた枝が 4 つのチェックを通り、光とともに合流する様子"
+  - scope:
+      path: "translations/ja/guide/02-find-issues-to-work-on.md"
+    values:
+      layout: doc
+      title: "OSS で取り組む issue の見つけ方"
+      description: "GitHub の検索フィルターと、本物のバグが隠れている 4 つの場所。機能、ドキュメント、テスト、性能、型の仕事の探し方も紹介します。"
+      lang: ja
+      key: c02
+      group: guide
+      permalink: "/ja/guide/find-issues-to-work-on/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "メインの線から分かれた枝が 4 つのチェックを通り、光とともに合流する様子"
+  - scope:
+      path: "translations/ja/guide/03-reproduce-a-bug.md"
+    values:
+      layout: doc
+      title: "バグの再現方法: 手順を追って解説"
+      description: "メインブランチでバグを再現し、例を小さくし、原因を突き止め、誰でも実行できる報告を書くまでの手順です。"
+      lang: ja
+      key: c03
+      group: guide
+      permalink: "/ja/guide/reproduce-a-bug/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "メインの線から分かれた枝が 4 つのチェックを通り、光とともに合流する様子"
+  - scope:
+      path: "translations/ja/guide/04-write-a-failing-test-first.md"
+    values:
+      layout: doc
+      title: "失敗するテストを先に書く方法"
+      description: "修正前に失敗し、修正後に通るテストの書き方。コマンド、マージされた実例、テストがないプロジェクトでの対処も紹介します。"
+      lang: ja
+      key: c04
+      group: guide
+      permalink: "/ja/guide/write-a-failing-test-first/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "メインの線から分かれた枝が 4 つのチェックを通り、光とともに合流する様子"
+  - scope:
+      path: "translations/ja/guide/05-keep-pull-requests-small.md"
+    values:
+      layout: doc
+      title: "プルリクエストの適切なサイズとは"
+      description: "このガイドのもとになったプルリクエストの中央値は 21 行です。変更を小さく保ち、差分を整え、大きな作業を分ける方法を解説します。"
+      lang: ja
+      key: c05
+      group: guide
+      permalink: "/ja/guide/keep-pull-requests-small/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "メインの線から分かれた枝が 4 つのチェックを通り、光とともに合流する様子"
+  - scope:
+      path: "translations/ja/guide/06-write-a-pull-request-description.md"
+    values:
+      layout: doc
+      title: "プルリクエストの説明の書き方"
+      description: "問題、原因、変更、証拠。レビュアーが 5 分で理解できるプルリクエストのタイトルと説明の書き方を、例とともに解説します。"
+      lang: ja
+      key: c06
+      group: guide
+      permalink: "/ja/guide/write-a-pull-request-description/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "メインの線から分かれた枝が 4 つのチェックを通り、光とともに合流する様子"
+  - scope:
+      path: "translations/ja/guide/07-respond-to-code-review.md"
+    values:
+      layout: doc
+      title: "コードレビューへの返信の仕方"
+      description: "指摘が正しいとき、同意できないとき、レビュアー同士の意見が違うときの返信の仕方を、使える文例とともに紹介します。"
+      lang: ja
+      key: c07
+      group: guide
+      permalink: "/ja/guide/respond-to-code-review/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "メインの線から分かれた枝が 4 つのチェックを通り、光とともに合流する様子"
+  - scope:
+      path: "translations/ja/guide/08-fix-failing-ci-checks.md"
+    values:
+      layout: doc
+      title: "CI が失敗する原因と直し方"
+      description: "プルリクエストの CI が失敗する 4 つの原因、ログの読み方、main でも壊れているテストへの対処を解説します。"
+      lang: ja
+      key: c08
+      group: guide
+      permalink: "/ja/guide/fix-failing-ci-checks/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "メインの線から分かれた枝が 4 つのチェックを通り、光とともに合流する様子"
+  - scope:
+      path: "translations/ja/guide/09-why-was-my-pull-request-rejected.md"
+    values:
+      layout: doc
+      title: "プルリクエストが却下される理由と対処"
+      description: "プルリクエストが却下されたり放置されたりするよくある理由と、それぞれの対処、確認するまでに待つ期間を表にまとめました。"
+      lang: ja
+      key: c09
+      group: guide
+      permalink: "/ja/guide/why-was-my-pull-request-rejected/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "メインの線から分かれた枝が 4 つのチェックを通り、光とともに合流する様子"
+  - scope:
+      path: "translations/ja/guide/10-build-an-open-source-reputation.md"
+    values:
+      layout: doc
+      title: "OSS で信頼を築く方法"
+      description: "役に立つ仕事を続けて OSS で信頼を築く方法と、マージされたプルリクエストを履歴書で見せる方法を紹介します。"
+      lang: ja
+      key: c10
+      group: guide
+      permalink: "/ja/guide/build-an-open-source-reputation/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "メインの線から分かれた枝が 4 つのチェックを通り、光とともに合流する様子"
+  - scope:
+      path: "translations/ja/case-studies.md"
+    values:
+      layout: doc
+      title: "プルリクエストの実例: 18 の事例"
+      description: "マージされたプルリクエストの実例 18 件。修正、機能、ドキュメント、テスト、型、性能について、証拠とレビューと教訓をまとめました。"
+      lang: ja
+      key: cases
+      group: tools
+      permalink: "/ja/case-studies/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "メインの線から分かれた枝が 4 つのチェックを通り、光とともに合流する様子"
+  - scope:
+      path: "translations/ja/checklist.md"
+    values:
+      layout: doc
+      title: "プルリクエストのチェックリスト"
+      description: "1 ページで使えるプルリクエストのチェックリスト。コードを書く前、変更、証拠、説明、送った後にすることを確認できます。"
+      lang: ja
+      key: checklist
+      group: tools
+      permalink: "/ja/checklist/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "メインの線から分かれた枝が 4 つのチェックを通り、光とともに合流する様子"
+  - scope:
+      path: "translations/ja/templates.md"
+    values:
+      layout: doc
+      title: "コピーして使えるプルリクエストのテンプレート"
+      description: "プルリクエストの説明、ドキュメントの変更、新機能、issue への立候補、催促、レビューへの返信のテンプレート集です。"
+      lang: ja
+      key: templates
+      group: tools
+      permalink: "/ja/templates/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "メインの線から分かれた枝が 4 つのチェックを通り、光とともに合流する様子"
+  - scope:
+      path: "translations/ja/glossary.md"
+    values:
+      layout: doc
+      title: "OSS 用語集: LGTM、nit、rebase とは"
+      description: "LGTM、nit、PTAL、squash、rebase、CLA など、プルリクエストとコードレビューで使う言葉の意味を 1 行ずつ説明します。"
+      lang: ja
+      key: glossary
+      group: tools
+      permalink: "/ja/glossary/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "メインの線から分かれた枝が 4 つのチェックを通り、光とともに合流する様子"
+  - scope:
+      path: "translations/ja/what-not-to-do.md"
+    values:
+      layout: doc
+      title: "OSS 貢献でやってはいけないこと"
+      description: "一度に大量のプルリクエスト、ノイズ、誤字だけの量産、催促、重複。OSS 貢献でやってはいけないことと、代わりにすることを紹介します。"
+      lang: ja
+      key: mistakes
+      group: tools
+      permalink: "/ja/what-not-to-do/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "メインの線から分かれた枝が 4 つのチェックを通り、光とともに合流する様子"
+  - scope:
+      path: "translations/ja/using-ai.md"
+    values:
+      layout: doc
+      title: "OSS への貢献に AI を使ってよいか"
+      description: "AI を使ったプルリクエストが受け入れられる場合、開示の方法、生成されたコードを送る前に確認することをまとめました。"
+      lang: ja
+      key: ai
+      group: tools
+      permalink: "/ja/using-ai/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "メインの線から分かれた枝が 4 つのチェックを通り、光とともに合流する様子"
+  - scope:
+      path: "translations/ja/first-merges.md"
+    values:
+      layout: doc
+      title: "初めての OSS 貢献: 7 ステップの挑戦"
+      description: "7 つのステップで初めての OSS 貢献に挑戦し、最初のマージをコミュニティの一覧に追加しましょう。"
+      lang: ja
+      key: first
+      group: community
+      permalink: "/ja/first-merges/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "メインの線から分かれた枝が 4 つのチェックを通り、光とともに合流する様子"
+  - scope:
+      path: "translations/ja/CONTRIBUTING.md"
+    values:
+      layout: doc
+      title: "このガイドに貢献する方法"
+      description: "プルリクエストのガイドを修正、翻訳、拡張する方法。ファイルの場所、基本のルール、実行するスクリプトを説明します。"
+      lang: ja
+      key: contributing
+      group: community
+      permalink: "/ja/contributing/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "メインの線から分かれた枝が 4 つのチェックを通り、光とともに合流する様子"

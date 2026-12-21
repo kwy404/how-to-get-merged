@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-[English](../../case-studies.md) · [Português](../pt-BR/case-studies.md) · **Español**
+[English](../../case-studies.md) · [Português](../pt-BR/case-studies.md) · **Español** · [日本語](../ja/case-studies.md)
 
 <!-- nav:end -->
 

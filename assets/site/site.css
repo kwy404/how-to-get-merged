@@ -188,6 +188,7 @@ html:lang(ja) .hm-prose h1,html:lang(zh-CN) .hm-prose h1{font-size:clamp(30px,4.
 .hm-prose>table{display:block;overflow:auto;border:1px solid var(--line);border-radius:14px}
 .hm-prose th,.hm-prose td{padding:12px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);min-width:120px}
 .hm-prose th{font-weight:600;font-size:14px;color:var(--dim)}
+@media(max-width:560px){.hm-prose th:first-child,.hm-prose td:first-child{min-width:84px}}
 .hm-prose tr:last-child td{border-bottom:0}
 .hm-code{position:relative}
 .hm-code pre{padding-right:72px}

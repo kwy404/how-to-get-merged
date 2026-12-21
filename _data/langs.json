@@ -13,5 +13,10 @@
   "code": "es",
   "name": "Español",
   "path": "es/"
+ },
+ {
+  "code": "ja",
+  "name": "日本語",
+  "path": "ja/"
  }
 ]

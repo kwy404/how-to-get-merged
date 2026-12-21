@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-[English](../../glossary.md) · [Português](../pt-BR/glossary.md) · **Español**
+[English](../../glossary.md) · [Português](../pt-BR/glossary.md) · **Español** · [日本語](../ja/glossary.md)
 
 <!-- nav:end -->
 

@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-**English** · [Português](../translations/pt-BR/guide/04-write-a-failing-test-first.md) · [Español](../translations/es/guide/04-write-a-failing-test-first.md)
+**English** · [Português](../translations/pt-BR/guide/04-write-a-failing-test-first.md) · [Español](../translations/es/guide/04-write-a-failing-test-first.md) · [日本語](../translations/ja/guide/04-write-a-failing-test-first.md)
 
 <!-- nav:end -->
 

@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-[English](../../../guide/08-fix-failing-ci-checks.md) · [Português](../../pt-BR/guide/08-fix-failing-ci-checks.md) · **Español**
+[English](../../../guide/08-fix-failing-ci-checks.md) · [Português](../../pt-BR/guide/08-fix-failing-ci-checks.md) · **Español** · [日本語](../../ja/guide/08-fix-failing-ci-checks.md)
 
 <!-- nav:end -->
 

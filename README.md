@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-**English** · [Português](translations/pt-BR/README.md) · [Español](translations/es/README.md)
+**English** · [Português](translations/pt-BR/README.md) · [Español](translations/es/README.md) · [日本語](translations/ja/README.md)
 
 <!-- nav:end -->
 
