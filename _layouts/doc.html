@@ -1,0 +1,29 @@
+---
+layout: default
+---
+{% assign lang = page.lang | default: 'en' %}{% assign T = site.data.i18n[lang] %}{% assign U = T.ui %}{% assign L = site.data.langs | where: 'code', lang | first %}{% assign base = site.baseurl | append: '/' | append: L.path %}
+{% assign assets = site.baseurl | append: '/assets/' %}{% assign c = content | replace: '../../../assets/', assets | replace: '../../assets/', assets | replace: '../assets/', assets %}
+{% assign parts = c | split: '<!-- nav:start -->' %}{% assign c = '' %}{% for p in parts %}{% assign q = p | split: '<!-- nav:end -->' | last %}{% assign c = c | append: q %}{% endfor %}{% assign c = c | split: '<!-- next:start -->' | first %}
+{% if page.group == 'guide' %}{% assign n = page.path | split: '/' | last | slice: 0, 2 %}{% capture pic %}<img class="hm-panel hm-art hm-on-light" src="{{ site.baseurl }}/assets/art/chapter-{{ n }}-light.svg" width="1200" height="340" alt="{{ T.pages[page.key].alt | escape }}"><img class="hm-panel hm-art hm-on-dark" src="{{ site.baseurl }}/assets/art/chapter-{{ n }}-dark.svg" width="1200" height="340" alt="{{ T.pages[page.key].alt | escape }}">{% endcapture %}{% assign a = c | split: '<!-- art:start -->' %}{% assign b = a[1] | split: '<!-- art:end -->' %}{% assign c = a[0] | append: pic | append: b[1] %}{% endif %}
+{% assign prev = nil %}{% assign next = nil %}{% assign hit = false %}{% for p in site.data.pages %}{% if hit and next == nil %}{% assign next = p %}{% endif %}{% if p.key == page.key %}{% assign hit = true %}{% endif %}{% unless hit %}{% assign prev = p %}{% endunless %}{% endfor %}
+<div class="hm-wrap hm-doc">
+  <aside class="hm-side" v-data="side()">
+    <button class="hm-side-btn flex items-center gap-2" type="button" @click="open = !open" :aria-expanded="String(open)" aria-controls="hm-nav">{% include icon.html n='menu' %}<span>{{ U.guide }}</span></button>
+    <nav id="hm-nav" class="hm-nav" :class="{'is-open': open}" aria-label="{{ U.guide }}">
+      {% assign groups = 'guide,tools,community' | split: ',' %}{% for g in groups %}<p>{{ U[g] }}</p>
+      <ul>{% for p in site.data.pages %}{% if p.group == g %}<li><a href="{{ base }}{{ p.slug }}"{% if p.key == page.key %} aria-current="page"{% endif %}>{{ T.pages[p.key].label }}</a></li>{% endif %}{% endfor %}</ul>{% endfor %}
+    </nav>
+  </aside>
+  <main id="main" class="hm-main" tabindex="-1">
+    <nav class="hm-crumb" aria-label="{{ U.breadcrumb }}"><a href="{{ base }}">{{ T.site }}</a><span aria-hidden="true">/</span><span>{{ T.pages[page.key].label }}</span></nav>
+    <article class="hm-prose" v-pre data-key="{{ page.key }}">
+{{ c }}
+    </article>
+    <nav class="hm-pager grid gap-3 md:grid-cols-2" aria-label="{{ U.prev }}, {{ U.next }}">
+      {% if prev %}<a href="{{ base }}{{ prev.slug }}" rel="prev"><small>{{ U.prev }}</small><b>{{ T.pages[prev.key].label }}</b></a>{% endif %}
+      {% if next %}<a class="is-next" href="{{ base }}{{ next.slug }}" rel="next"><small>{{ U.next }}</small><b>{{ T.pages[next.key].label }}</b></a>{% endif %}
+    </nav>
+    <p class="hm-edit"><a href="https://github.com/kwy404/how-to-get-merged/blob/main/{{ page.path }}">{{ U.edit }}</a></p>
+  </main>
+  <aside class="hm-toc" aria-label="{{ U.on_page }}" hidden><p>{{ U.on_page }}</p><ul></ul></aside>
+</div>

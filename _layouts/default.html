@@ -1,0 +1,55 @@
+{% assign lang = page.lang | default: 'en' %}{% assign T = site.data.i18n[lang] %}{% assign U = T.ui %}{% assign L = site.data.langs | where: 'code', lang | first %}{% assign base = site.baseurl | append: '/' | append: L.path %}<!doctype html>
+<html lang="{{ lang }}" class="light" data-theme="light">
+<head>
+{% include head.html %}
+{% if page.key == 'home' %}{% include ld-home.html %}{% elsif page.key %}{% include ld-doc.html %}{% endif %}
+</head>
+<body class="hm-body">
+<a class="hm-skip" href="#main">{{ U.skip }}</a>
+<header class="hm-head">
+  <div class="hm-wrap flex items-center gap-2">
+    <a class="hm-brand flex items-center gap-3" href="{{ base }}">{% include mark.html %}<span>{{ T.site }}</span></a>
+    <div class="flex-1"></div>
+    <div v-data="search()" v-init="init()" @keydown="key($event)">
+      <button class="hm-search-btn flex items-center gap-2" type="button" @click="show()" aria-haspopup="dialog" aria-label="{{ U.search }}">{% include icon.html n='search' %}<span class="hidden md:inline">{{ U.search }}</span><kbd class="hidden md:inline">/</kbd></button>
+      <dialog class="hm-dialog" id="hm-search" aria-label="{{ U.search }}" @click="backdrop($event)" @close="open = false">
+        <div class="hm-dialog-in">
+          <div class="hm-field flex items-center gap-3">{% include icon.html n='search' %}<input id="hm-q" type="search" v-model="q" @input="run()" placeholder="{{ U.search_ph }}" aria-label="{{ U.search_ph }}" autocomplete="off" spellcheck="false" aria-controls="hm-results"><button class="hm-icon-btn" type="button" @click="hide()" aria-label="{{ U.close }}">{% include icon.html n='x' %}</button></div>
+          <div id="hm-results" class="hm-results" role="region" aria-live="polite">
+            <p class="hm-hint" v-show="!q">{{ U.search_hint }}</p>
+            <p class="hm-hint" v-show="q && !results.length" v-cloak>{{ U.search_none }}</p>
+            <a class="hm-result" v-for="r in results" :key="r.u" :href="r.u" @click="hide()"><small v-text="r.p"></small><b v-text="r.t"></b><span v-text="r.s"></span></a>
+          </div>
+        </div>
+      </dialog>
+    </div>
+    <details class="hm-pop" v-data="pop()" @click.outside="shut($el)" @keydown.escape="shut($el, true)">
+      <summary class="hm-icon-btn" aria-label="{{ U.language }}: {{ T.name }}">{% include icon.html n='globe' %}<span class="hidden md:inline">{{ T.name }}</span></summary>
+      <ul class="hm-menu">{% for x in site.data.langs %}<li><a href="{{ site.baseurl }}/{{ x.path }}{{ slug }}" lang="{{ x.code }}" hreflang="{{ x.code }}"{% if x.code == lang %} aria-current="true"{% endif %}>{{ x.name }}{% if x.code == lang %}{% include icon.html n='check' %}{% endif %}</a></li>{% endfor %}</ul>
+    </details>
+    <button class="hm-icon-btn hm-js" type="button" v-data="theme()" v-init="init()" @click="flip()" :aria-pressed="String(dark)" aria-label="{{ U.theme }}"><span class="hm-when-dark">{% include icon.html n='sun' %}</span><span class="hm-when-light">{% include icon.html n='moon' %}</span></button>
+    <a class="hm-icon-btn" href="https://github.com/kwy404/how-to-get-merged" aria-label="GitHub">{% include icon.html n='brand-github' %}</a>
+  </div>
+  {% if page.key != 'home' %}<div class="hm-progress" aria-hidden="true"><i></i></div>{% endif %}
+</header>
+{{ content }}
+<footer class="hm-foot">
+  <div class="hm-wrap grid gap-8 md:grid-cols-2">
+    <div>
+      <p class="hm-built">{{ U.built }}</p>
+      <ul class="hm-libs flex flex-wrap gap-3">
+        <li><a class="flex items-center gap-2" href="https://kwy404.github.io/Voodoo.js/"><img src="{{ site.baseurl }}/assets/site/logo-voodoo.svg" width="24" height="24" alt="" loading="lazy">Voodoo.js</a></li>
+        <li><a class="flex items-center gap-2" href="https://kwy404.github.io/monsoon/"><img src="{{ site.baseurl }}/assets/site/logo-monsoon.svg" width="24" height="24" alt="" loading="lazy">Monsoon</a></li>
+        <li><a class="flex items-center gap-2" href="https://kwy404.github.io/glyphfox/"><img src="{{ site.baseurl }}/assets/site/logo-glyphfox.svg" width="24" height="24" alt="" loading="lazy">glyphfox</a></li>
+      </ul>
+    </div>
+    <div class="hm-foot-r">
+      <p><a href="https://github.com/kwy404/how-to-get-merged">{{ U.star }}</a><a href="{{ base }}contributing/">{{ T.pages.contributing.label }}</a><a href="{{ base }}first-merges/">{{ T.pages.first.label }}</a></p>
+      <p>{{ U.by }} <a href="https://kwy404.github.io/kwy404/">kwy404</a> · <a href="https://creativecommons.org/licenses/by/4.0/">{{ U.license }}</a></p>
+      <p class="hm-js"><button class="hm-motion" type="button" v-data="motion()" @click="flip()"><span class="hm-when-moving flex items-center gap-2">{% include icon.html n='pause' %}{{ U.pause }}</span><span class="hm-when-still flex items-center gap-2">{% include icon.html n='play' %}{{ U.play }}</span></button></p>
+    </div>
+  </div>
+</footer>
+<script type="application/json" id="hm-data">{"search":"{{ site.baseurl }}/assets/search/{{ lang }}.json?v={{ site.asset_version }}","copy":{{ U.copy | jsonify }},"copied":{{ U.copied | jsonify }},"progress":{{ U.progress | jsonify }},"reset":{{ U.reset | jsonify }},"shown":{{ U.shown | jsonify }}}</script>
+</body>
+</html>

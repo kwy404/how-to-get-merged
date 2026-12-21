@@ -1,0 +1,47 @@
+---
+layout: default
+---
+{% assign lang = page.lang | default: 'en' %}{% assign T = site.data.i18n[lang] %}{% assign U = T.ui %}{% assign H = T.home %}{% assign S = site.data.stats %}{% assign L = site.data.langs | where: 'code', lang | first %}{% assign base = site.baseurl | append: '/' | append: L.path %}
+<main id="main" tabindex="-1">
+  <section class="hm-hero"><div class="hm-wrap">
+    <h1>{{ H.h1 }}</h1>
+    <p class="hm-lead">{% include fill.html s=H.hero_sub %}</p>
+    <p class="flex flex-wrap gap-3"><a class="hm-cta" href="{{ base }}{{ site.data.pages[1].slug }}">{{ H.cta }}{% include icon.html n='arrow-right' %}</a><a class="hm-cta is-ghost" href="#cases">{{ H.cta2 }}</a></p>
+    <img class="hm-panel hm-art hm-on-light" src="{{ site.baseurl }}/assets/art/map-light.svg" width="1200" height="300" alt="{{ H.map_alt }}"><img class="hm-panel hm-art hm-on-dark" src="{{ site.baseurl }}/assets/art/map-dark.svg" width="1200" height="300" alt="{{ H.map_alt }}">
+    <dl class="hm-nums grid grid-cols-2 md:grid-cols-4">
+      <div><dt>{{ H.n_merged }}</dt><dd>{{ S.merged }}</dd></div>
+      <div><dt>{{ H.n_repos }}</dt><dd>{{ S.repos }}</dd></div>
+      <div><dt>{{ H.n_lines }}</dt><dd>{{ S.median_lines }}</dd></div>
+      <div><dt>{{ H.n_tests }}</dt><dd>{{ S.with_tests }}</dd></div>
+    </dl>
+    <p class="hm-note"><a href="{{ S.query | replace: '&', '&amp;' }}">{% include fill.html s=H.counted_short %}</a>{% if site.data.ranking.enabled %} · <a href="{{ site.data.ranking.url }}">{{ site.data.ranking.line[lang] }} ({{ site.data.ranking.date }})</a>{% endif %}</p>
+  </div></section>
+  <section class="hm-sec"><div class="hm-wrap hm-split">
+    <h2>{{ H.steps_h }}</h2>
+    <ol class="hm-steps">{% for s in T.steps %}{% assign p = site.data.pages | where: 'key', s[2] | first %}<li><a href="{{ base }}{{ p.slug }}"><b>{{ s[0] }}</b><span>{{ s[1] }}</span></a></li>{% endfor %}</ol>
+  </div></section>
+  <section class="hm-sec" id="cases" v-data="cases()"><div class="hm-wrap">
+    <div class="hm-split hm-split-end"><h2>{{ H.cases_h }}</h2><p class="hm-sub">{{ H.cases_p }}</p></div>
+    <div class="hm-filter hm-js flex flex-wrap items-center gap-2" role="group" aria-label="{{ H.type_c }}">
+      {% assign types = 'all,fix,feat,docs,test,perf,types' | split: ',' %}{% for t in types %}<button class="hm-chip" type="button" @click="type = '{{ t }}'" :aria-pressed="String(type === '{{ t }}')">{% if t == 'all' %}{{ U.all }}{% else %}{{ T.types[t] }}{% endif %}</button>{% endfor %}
+      <details class="hm-pop hm-pop-l" v-data="pop()" @click.outside="shut($el)" @keydown.escape="shut($el, true)"><summary class="hm-chip"><span v-text="project || '{{ U.all_projects }}'">{{ U.all_projects }}</span>{% include icon.html n='chevron-down' %}</summary>
+        <ul class="hm-menu"><li><button type="button" @click="pick(''); shut($el)">{{ U.all_projects }}</button></li>{% assign seen = '' %}{% for c in site.data.cases %}{% assign r = c.repo | split: '/' | last %}{% unless seen contains r %}{% assign seen = seen | append: ' ' | append: r %}<li><button type="button" @click="pick('{{ r }}'); shut($el)">{{ r }}</button></li>{% endunless %}{% endfor %}</ul></details>
+      <span class="hm-count" aria-live="polite" v-text="label()"></span>
+    </div>
+    <ul class="hm-cards grid md:grid-cols-2 lg:grid-cols-3">{% for c in site.data.cases %}{% assign t = T.cases[c.id] %}{% assign r = c.repo | split: '/' | last %}
+      <li data-type="{{ c.type }}" data-project="{{ r }}" v-show="on('{{ c.type }}', '{{ r }}')"><a href="{{ base }}case-studies/#{{ c.id }}"><span class="flex items-center gap-2"><em class="hm-tag t-{{ c.type }}">{{ T.types[c.type] }}</em><small>{{ c.repo }}</small></span><b>{{ t[0] | markdownify | strip_html | strip }}</b><span class="hm-lesson">{{ t[5] | markdownify | strip_html | strip }}</span><small class="hm-diff">+{{ c.add }} / -{{ c.del }}</small></a></li>{% endfor %}</ul>
+    <p class="hm-hint" v-show="count() === 0" v-cloak>{{ U.none }}</p>
+  </div></section>
+  <section class="hm-sec"><div class="hm-wrap hm-split">
+    <h2>{{ H.toc_h }}</h2>
+    <ol class="hm-index">{% for p in site.data.pages %}{% if p.group == 'guide' %}{% assign n = p.file | split: '/' | last | slice: 0, 2 %}<li><a href="{{ base }}{{ p.slug }}"><img class="hm-on-light" src="{{ site.baseurl }}/assets/art/icon-{{ n }}-light.svg" width="40" height="40" alt="" loading="lazy"><img class="hm-on-dark" src="{{ site.baseurl }}/assets/art/icon-{{ n }}-dark.svg" width="40" height="40" alt="" loading="lazy"><span><b>{{ T.pages[p.key].label }}</b><small>{{ T.pages[p.key].title }}</small></span>{% include icon.html n='arrow-right' %}</a></li>{% endif %}{% endfor %}</ol>
+  </div></section>
+  <section class="hm-sec"><div class="hm-wrap hm-split">
+    <h2>{{ H.tools_h }}</h2>
+    <ul class="hm-tools grid md:grid-cols-2">{% for p in site.data.pages %}{% if p.group == 'tools' or p.group == 'community' %}<li><a href="{{ base }}{{ p.slug }}"><b>{{ T.pages[p.key].label }}</b><span>{{ T.pages[p.key].desc }}</span></a></li>{% endif %}{% endfor %}</ul>
+  </div></section>
+  <section class="hm-sec"><div class="hm-wrap hm-split">
+    <h2>{{ H.faq_h }}</h2>
+    <div class="hm-faq">{% for f in T.faq %}<details{% if forloop.first %} open{% endif %}><summary><h3>{{ f[0] }}</h3>{% include icon.html n='chevron-down' %}</summary><p>{% include fill.html s=f[1] %}</p></details>{% endfor %}</div>
+  </div></section>
+</main>
