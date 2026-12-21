@@ -1,1 +1,1 @@
-{{ include.s | replace: '{merged}', site.data.stats.merged | replace: '{repos}', site.data.stats.repos | replace: '{date}', site.data.stats.counted_on | replace: '{query}', site.data.stats.query }}
+{% assign filled = include.s | replace: '{merged}', site.data.stats.merged | replace: '{repos}', site.data.stats.repos | replace: '{date}', site.data.stats.counted_on | replace: '{query}', site.data.stats.query %}{{ filled }}
