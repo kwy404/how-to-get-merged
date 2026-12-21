@@ -18,5 +18,10 @@
   "code": "ja",
   "name": "日本語",
   "path": "ja/"
+ },
+ {
+  "code": "zh-CN",
+  "name": "简体中文",
+  "path": "zh-cn/"
  }
 ]

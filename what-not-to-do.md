@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-**English** · [Português](translations/pt-BR/what-not-to-do.md) · [Español](translations/es/what-not-to-do.md) · [日本語](translations/ja/what-not-to-do.md)
+**English** · [Português](translations/pt-BR/what-not-to-do.md) · [Español](translations/es/what-not-to-do.md) · [日本語](translations/ja/what-not-to-do.md) · [简体中文](translations/zh-CN/what-not-to-do.md)
 
 <!-- nav:end -->
 

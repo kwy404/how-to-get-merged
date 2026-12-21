@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-[English](../../../guide/10-build-an-open-source-reputation.md) · [Português](../../pt-BR/guide/10-build-an-open-source-reputation.md) · [Español](../../es/guide/10-build-an-open-source-reputation.md) · **日本語**
+[English](../../../guide/10-build-an-open-source-reputation.md) · [Português](../../pt-BR/guide/10-build-an-open-source-reputation.md) · [Español](../../es/guide/10-build-an-open-source-reputation.md) · **日本語** · [简体中文](../../zh-CN/guide/10-build-an-open-source-reputation.md)
 
 <!-- nav:end -->
 

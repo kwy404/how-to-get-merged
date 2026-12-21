@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-[English](../../CONTRIBUTING.md) · **Português** · [Español](../es/CONTRIBUTING.md) · [日本語](../ja/CONTRIBUTING.md)
+[English](../../CONTRIBUTING.md) · **Português** · [Español](../es/CONTRIBUTING.md) · [日本語](../ja/CONTRIBUTING.md) · [简体中文](../zh-CN/CONTRIBUTING.md)
 
 <!-- nav:end -->
 

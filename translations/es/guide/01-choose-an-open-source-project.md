@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-[English](../../../guide/01-choose-an-open-source-project.md) · [Português](../../pt-BR/guide/01-choose-an-open-source-project.md) · **Español** · [日本語](../../ja/guide/01-choose-an-open-source-project.md)
+[English](../../../guide/01-choose-an-open-source-project.md) · [Português](../../pt-BR/guide/01-choose-an-open-source-project.md) · **Español** · [日本語](../../ja/guide/01-choose-an-open-source-project.md) · [简体中文](../../zh-CN/guide/01-choose-an-open-source-project.md)
 
 <!-- nav:end -->
 

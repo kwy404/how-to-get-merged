@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-**English** · [Português](../translations/pt-BR/guide/02-find-issues-to-work-on.md) · [Español](../translations/es/guide/02-find-issues-to-work-on.md) · [日本語](../translations/ja/guide/02-find-issues-to-work-on.md)
+**English** · [Português](../translations/pt-BR/guide/02-find-issues-to-work-on.md) · [Español](../translations/es/guide/02-find-issues-to-work-on.md) · [日本語](../translations/ja/guide/02-find-issues-to-work-on.md) · [简体中文](../translations/zh-CN/guide/02-find-issues-to-work-on.md)
 
 <!-- nav:end -->
 

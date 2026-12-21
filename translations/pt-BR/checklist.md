@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-[English](../../checklist.md) · **Português** · [Español](../es/checklist.md) · [日本語](../ja/checklist.md)
+[English](../../checklist.md) · **Português** · [Español](../es/checklist.md) · [日本語](../ja/checklist.md) · [简体中文](../zh-CN/checklist.md)
 
 <!-- nav:end -->
 

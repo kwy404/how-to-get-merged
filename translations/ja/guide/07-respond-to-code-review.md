@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-[English](../../../guide/07-respond-to-code-review.md) · [Português](../../pt-BR/guide/07-respond-to-code-review.md) · [Español](../../es/guide/07-respond-to-code-review.md) · **日本語**
+[English](../../../guide/07-respond-to-code-review.md) · [Português](../../pt-BR/guide/07-respond-to-code-review.md) · [Español](../../es/guide/07-respond-to-code-review.md) · **日本語** · [简体中文](../../zh-CN/guide/07-respond-to-code-review.md)
 
 <!-- nav:end -->
 

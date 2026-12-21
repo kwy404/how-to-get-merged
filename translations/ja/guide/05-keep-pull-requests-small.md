@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-[English](../../../guide/05-keep-pull-requests-small.md) · [Português](../../pt-BR/guide/05-keep-pull-requests-small.md) · [Español](../../es/guide/05-keep-pull-requests-small.md) · **日本語**
+[English](../../../guide/05-keep-pull-requests-small.md) · [Português](../../pt-BR/guide/05-keep-pull-requests-small.md) · [Español](../../es/guide/05-keep-pull-requests-small.md) · **日本語** · [简体中文](../../zh-CN/guide/05-keep-pull-requests-small.md)
 
 <!-- nav:end -->
 

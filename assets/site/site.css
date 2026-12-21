@@ -86,7 +86,8 @@ html:lang(ja) .hm-hero h1,html:lang(zh-CN) .hm-hero h1{max-width:none;font-size:
 .hm-note a{display:inline-block;padding-block:10px;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--line-2)}
 .hm-note a:hover{color:var(--ink)}
 .hm-sec{border-top:1px solid var(--line);padding-block:clamp(56px,8vw,112px)}
-.hm-split{display:grid;gap:28px 48px}
+.hm-split{display:grid;grid-template-columns:minmax(0,1fr);gap:28px 48px}
+.hm-body h1,.hm-body h2,.hm-body h3{overflow-wrap:anywhere}
 .hm-sec h2{font-size:clamp(30px,3.8vw,48px);font-weight:600;line-height:1.05;letter-spacing:-.04em;text-wrap:balance}
 html:lang(ja) .hm-sec h2,html:lang(zh-CN) .hm-sec h2{line-height:1.25;letter-spacing:-.02em;word-break:auto-phrase}
 .hm-sub{max-width:52ch;color:var(--dim);font-size:19px}

@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-[English](../../using-ai.md) · [Português](../pt-BR/using-ai.md) · **Español** · [日本語](../ja/using-ai.md)
+[English](../../using-ai.md) · [Português](../pt-BR/using-ai.md) · **Español** · [日本語](../ja/using-ai.md) · [简体中文](../zh-CN/using-ai.md)
 
 <!-- nav:end -->
 

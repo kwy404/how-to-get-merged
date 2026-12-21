@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-[English](../../templates.md) · [Português](../pt-BR/templates.md) · [Español](../es/templates.md) · **日本語**
+[English](../../templates.md) · [Português](../pt-BR/templates.md) · [Español](../es/templates.md) · **日本語** · [简体中文](../zh-CN/templates.md)
 
 <!-- nav:end -->
 

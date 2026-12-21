@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-[English](../../../guide/06-write-a-pull-request-description.md) · [Português](../../pt-BR/guide/06-write-a-pull-request-description.md) · [Español](../../es/guide/06-write-a-pull-request-description.md) · **日本語**
+[English](../../../guide/06-write-a-pull-request-description.md) · [Português](../../pt-BR/guide/06-write-a-pull-request-description.md) · [Español](../../es/guide/06-write-a-pull-request-description.md) · **日本語** · [简体中文](../../zh-CN/guide/06-write-a-pull-request-description.md)
 
 <!-- nav:end -->
 
