@@ -4,7 +4,7 @@ url: https://kwy404.github.io
 baseurl: /how-to-get-merged
 repository: kwy404/how-to-get-merged
 author: kwy404
-asset_version: "9998cf5c02"
+asset_version: "66f1c9ff42"
 markdown: kramdown
 kramdown:
   input: GFM
@@ -30,6 +30,8 @@ twitter:
 include:
   - README.md
   - CONTRIBUTING.md
+  - translations/pt-BR/README.md
+  - translations/pt-BR/CONTRIBUTING.md
 exclude:
   - scripts
   - LICENSE
@@ -322,3 +324,288 @@ defaults:
         width: 1280
         height: 640
         alt: "A branch leaves the main line, passes four checks and merges back with a glow"
+  - scope:
+      path: "translations/pt-BR/README.md"
+    values:
+      layout: home
+      title: "Como ter um pull request aceito: guia prático"
+      description: "Aprenda como ter um pull request aceito: 10 capítulos, modelos para copiar e 18 estudos de caso de pull requests reais que entraram."
+      lang: pt-BR
+      key: home
+      group: start
+      permalink: "/pt-br/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Uma branch sai da linha principal, passa por quatro verificações e volta com um brilho"
+  - scope:
+      path: "translations/pt-BR/guide/01-choose-an-open-source-project.md"
+    values:
+      layout: doc
+      title: "Como escolher um projeto open source para contribuir"
+      description: "Três verificações para escolher um projeto open source: você usa, ele aceita gente de fora e você consegue rodar os testes."
+      lang: pt-BR
+      key: c01
+      group: guide
+      permalink: "/pt-br/guide/choose-an-open-source-project/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Uma branch sai da linha principal, passa por quatro verificações e volta com um brilho"
+  - scope:
+      path: "translations/pt-BR/guide/02-find-issues-to-work-on.md"
+    values:
+      layout: doc
+      title: "Como encontrar issues para contribuir"
+      description: "Filtros de busca do GitHub e quatro lugares onde os bugs reais se escondem, além de docs, testes, desempenho, tipos e recursos."
+      lang: pt-BR
+      key: c02
+      group: guide
+      permalink: "/pt-br/guide/find-issues-to-work-on/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Uma branch sai da linha principal, passa por quatro verificações e volta com um brilho"
+  - scope:
+      path: "translations/pt-BR/guide/03-reproduce-a-bug.md"
+    values:
+      layout: doc
+      title: "Como reproduzir um bug, passo a passo"
+      description: "Reproduza o bug na branch principal, reduza o exemplo, encontre a causa e escreva um relato que qualquer pessoa consegue rodar."
+      lang: pt-BR
+      key: c03
+      group: guide
+      permalink: "/pt-br/guide/reproduce-a-bug/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Uma branch sai da linha principal, passa por quatro verificações e volta com um brilho"
+  - scope:
+      path: "translations/pt-BR/guide/04-write-a-failing-test-first.md"
+    values:
+      layout: doc
+      title: "Como escrever um teste que falha primeiro"
+      description: "Escreva um teste que falha antes da correção e passa depois. Comandos, exemplos de pull requests aceitos e o que fazer sem testes."
+      lang: pt-BR
+      key: c04
+      group: guide
+      permalink: "/pt-br/guide/write-a-failing-test-first/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Uma branch sai da linha principal, passa por quatro verificações e volta com um brilho"
+  - scope:
+      path: "translations/pt-BR/guide/05-keep-pull-requests-small.md"
+    values:
+      layout: doc
+      title: "Qual o tamanho ideal de um pull request?"
+      description: "O pull request mediano deste guia muda 21 linhas. Como manter a mudança pequena, limpar o diff e dividir um trabalho grande."
+      lang: pt-BR
+      key: c05
+      group: guide
+      permalink: "/pt-br/guide/keep-pull-requests-small/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Uma branch sai da linha principal, passa por quatro verificações e volta com um brilho"
+  - scope:
+      path: "translations/pt-BR/guide/06-write-a-pull-request-description.md"
+    values:
+      layout: doc
+      title: "Como escrever a descrição de um pull request"
+      description: "Problema, causa, mudança e prova: como escrever título e descrição que quem revisa entende em cinco minutos."
+      lang: pt-BR
+      key: c06
+      group: guide
+      permalink: "/pt-br/guide/write-a-pull-request-description/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Uma branch sai da linha principal, passa por quatro verificações e volta com um brilho"
+  - scope:
+      path: "translations/pt-BR/guide/07-respond-to-code-review.md"
+    values:
+      layout: doc
+      title: "Como responder comentários de code review"
+      description: "O que responder quando a revisão tem razão, quando você discorda e quando duas pessoas pedem coisas diferentes, com respostas prontas."
+      lang: pt-BR
+      key: c07
+      group: guide
+      permalink: "/pt-br/guide/respond-to-code-review/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Uma branch sai da linha principal, passa por quatro verificações e volta com um brilho"
+  - scope:
+      path: "translations/pt-BR/guide/08-fix-failing-ci-checks.md"
+    values:
+      layout: doc
+      title: "Por que o CI do meu pull request falhou?"
+      description: "Os quatro motivos para o CI falhar em um pull request, como ler o log e o que fazer quando o teste também está quebrado na main."
+      lang: pt-BR
+      key: c08
+      group: guide
+      permalink: "/pt-br/guide/fix-failing-ci-checks/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Uma branch sai da linha principal, passa por quatro verificações e volta com um brilho"
+  - scope:
+      path: "translations/pt-BR/guide/09-why-was-my-pull-request-rejected.md"
+    values:
+      layout: doc
+      title: "Por que meu pull request foi rejeitado?"
+      description: "Uma tabela com os motivos comuns para um pull request ser rejeitado ou ignorado, o que fazer em cada caso e quanto esperar."
+      lang: pt-BR
+      key: c09
+      group: guide
+      permalink: "/pt-br/guide/why-was-my-pull-request-rejected/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Uma branch sai da linha principal, passa por quatro verificações e volta com um brilho"
+  - scope:
+      path: "translations/pt-BR/guide/10-build-an-open-source-reputation.md"
+    values:
+      layout: doc
+      title: "Como construir reputação no open source"
+      description: "Como construir reputação no open source com trabalho útil e constante, e como mostrar pull requests aceitos no currículo."
+      lang: pt-BR
+      key: c10
+      group: guide
+      permalink: "/pt-br/guide/build-an-open-source-reputation/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Uma branch sai da linha principal, passa por quatro verificações e volta com um brilho"
+  - scope:
+      path: "translations/pt-BR/case-studies.md"
+    values:
+      layout: doc
+      title: "Exemplos de pull request: 18 estudos de caso reais"
+      description: "18 exemplos de pull requests aceitos: correções, recursos, docs, testes, tipos e desempenho, com a prova, a revisão e a lição."
+      lang: pt-BR
+      key: cases
+      group: tools
+      permalink: "/pt-br/case-studies/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Uma branch sai da linha principal, passa por quatro verificações e volta com um brilho"
+  - scope:
+      path: "translations/pt-BR/checklist.md"
+    values:
+      layout: doc
+      title: "Checklist de pull request: antes de abrir"
+      description: "Um checklist de pull request em uma página: antes do código, a mudança, a prova, a descrição e o que fazer depois de abrir."
+      lang: pt-BR
+      key: checklist
+      group: tools
+      permalink: "/pt-br/checklist/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Uma branch sai da linha principal, passa por quatro verificações e volta com um brilho"
+  - scope:
+      path: "translations/pt-BR/templates.md"
+    values:
+      layout: doc
+      title: "Modelo de descrição de pull request para copiar"
+      description: "Modelos prontos para copiar: descrição de pull request, mudança em docs, recurso novo, pedido de issue e respostas à revisão."
+      lang: pt-BR
+      key: templates
+      group: tools
+      permalink: "/pt-br/templates/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Uma branch sai da linha principal, passa por quatro verificações e volta com um brilho"
+  - scope:
+      path: "translations/pt-BR/glossary.md"
+    values:
+      layout: doc
+      title: "Glossário de open source: LGTM, nit, rebase"
+      description: "O que significam LGTM, nit, PTAL, squash, rebase, CLA e outras palavras de pull requests e code review, em uma linha cada."
+      lang: pt-BR
+      key: glossary
+      group: tools
+      permalink: "/pt-br/glossary/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Uma branch sai da linha principal, passa por quatro verificações e volta com um brilho"
+  - scope:
+      path: "translations/pt-BR/what-not-to-do.md"
+    values:
+      layout: doc
+      title: "Erros ao contribuir com open source"
+      description: "O que não fazer no open source: pull requests demais de uma vez, ruído, caça a erros de digitação, cobranças e duplicatas."
+      lang: pt-BR
+      key: mistakes
+      group: tools
+      permalink: "/pt-br/what-not-to-do/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Uma branch sai da linha principal, passa por quatro verificações e volta com um brilho"
+  - scope:
+      path: "translations/pt-BR/using-ai.md"
+    values:
+      layout: doc
+      title: "Posso usar IA para contribuir com open source?"
+      description: "Quando pull requests feitos com ajuda de IA são aceitos, como avisar e o que conferir antes de enviar qualquer linha gerada."
+      lang: pt-BR
+      key: ai
+      group: tools
+      permalink: "/pt-br/using-ai/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Uma branch sai da linha principal, passa por quatro verificações e volta com um brilho"
+  - scope:
+      path: "translations/pt-BR/first-merges.md"
+    values:
+      layout: doc
+      title: "Sua primeira contribuição open source: um desafio"
+      description: "Faça sua primeira contribuição open source com um desafio de sete passos e depois adicione seu primeiro merge à lista."
+      lang: pt-BR
+      key: first
+      group: community
+      permalink: "/pt-br/first-merges/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Uma branch sai da linha principal, passa por quatro verificações e volta com um brilho"
+  - scope:
+      path: "translations/pt-BR/CONTRIBUTING.md"
+    values:
+      layout: doc
+      title: "Como contribuir com este guia"
+      description: "Como corrigir, traduzir ou ampliar este guia sobre pull requests: onde ficam os arquivos, as regras e os scripts para rodar."
+      lang: pt-BR
+      key: contributing
+      group: community
+      permalink: "/pt-br/contributing/"
+      image:
+        path: /assets/social/social.png
+        width: 1280
+        height: 640
+        alt: "Uma branch sai da linha principal, passa por quatro verificações e volta com um brilho"

@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-**English**
+**English** · [Português](../translations/pt-BR/guide/05-keep-pull-requests-small.md)
 
 <!-- nav:end -->
 

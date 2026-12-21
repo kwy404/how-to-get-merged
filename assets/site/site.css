@@ -9,8 +9,8 @@
 }
 html:lang(ja){--font-sans:Geist,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic Medium","Noto Sans JP",Meiryo,sans-serif}
 html:lang(zh-CN){--font-sans:Geist,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif}
-html.light{color-scheme:only light;--bg:#fbfbfd;--panel:#fff;--soft:#f1f2f6;--ink:#15161a;--dim:#555b67;--line:rgb(11 16 32/.13);--line-2:rgb(11 16 32/.3);--ice:#2f5fb3;--lav:#6a4fbb;--pea:#a84a24;--tea:#1b6e64;--glow:rgb(61 111 196/.2);--veil:rgb(251 251 253/.94);--shade:rgb(11 16 32/.36)}
-html.dark{color-scheme:dark;--bg:#050507;--panel:#0b0b0f;--soft:#14141a;--ink:#f5f5f7;--dim:#a3a8b4;--line:rgb(255 255 255/.13);--line-2:rgb(255 255 255/.32);--ice:#cfe3ff;--lav:#d8cdff;--pea:#ffd8c6;--tea:#c6efe9;--glow:rgb(207 227 255/.16);--veil:rgb(5 5 7/.94);--shade:rgb(0 0 0/.66)}
+html.light{color-scheme:only light;--bg:#fbfbfd;--panel:#fff;--soft:#f1f2f6;--ink:#15161a;--dim:#555b67;--line:rgb(11 16 32/.13);--line-2:rgb(11 16 32/.3);--ice:#2f5fb3;--lav:#6a4fbb;--pea:#a84a24;--tea:#1b6e64;--glow:rgb(61 111 196/.2);--shade:rgb(11 16 32/.36)}
+html.dark{color-scheme:dark;--bg:#050507;--panel:#0b0b0f;--soft:#14141a;--ink:#f5f5f7;--dim:#a3a8b4;--line:rgb(255 255 255/.13);--line-2:rgb(255 255 255/.32);--ice:#cfe3ff;--lav:#d8cdff;--pea:#ffd8c6;--tea:#c6efe9;--glow:rgb(207 227 255/.16);--shade:rgb(0 0 0/.66)}
 html.light,html.dark{--background:var(--bg);--foreground:var(--ink);--muted-foreground:var(--dim);--border:var(--line);--ring:var(--ice);background:var(--bg);color:var(--ink)}
 html{scroll-padding-top:88px;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 html:not(.still){scroll-behavior:smooth}
@@ -26,9 +26,9 @@ main:focus{outline:0}
 .hm-skip:focus{transform:none}
 
 /* header */
-.hm-head{position:sticky;top:0;z-index:40;background:var(--veil);border-bottom:1px solid var(--line)}
+.hm-head{position:sticky;top:0;z-index:40;background:var(--bg);border-bottom:1px solid var(--line)}
 .hm-head>.hm-wrap{height:64px}
-.hm-brand{min-height:44px;font-weight:600;letter-spacing:-.015em;white-space:nowrap}
+.hm-brand{min-height:44px;min-width:44px;font-weight:600;letter-spacing:-.015em;white-space:nowrap}
 .hm-mark{fill:none;stroke:var(--ink);stroke-width:2.4;stroke-linecap:round}
 .hm-mark .b{stroke:var(--ice)}
 .hm-mark circle{fill:var(--bg)}
@@ -76,7 +76,7 @@ html:lang(ja) .hm-hero h1,html:lang(zh-CN) .hm-hero h1{max-width:none;font-size:
 .hm-cta:hover{background:var(--ice);border-color:var(--ice)}
 .hm-cta.is-ghost{background:transparent;border-color:var(--line-2);color:var(--ink)}
 .hm-cta.is-ghost:hover{border-color:var(--ink)}
-.hm-panel{display:block;width:100%;height:auto;border-radius:clamp(8px,2vw,24px)}
+.hm-panel{display:block;width:100%;height:auto}
 .hm-hero .hm-panel{margin-top:clamp(40px,6vw,72px)}
 .hm-nums{margin-top:clamp(32px,5vw,56px);border-top:1px solid var(--line)}
 .hm-nums>div{display:flex;flex-direction:column-reverse;justify-content:flex-end;gap:4px;padding:20px 20px 8px 0}
@@ -129,6 +129,11 @@ html:lang(ja) .hm-sec h2,html:lang(zh-CN) .hm-sec h2{line-height:1.25;letter-spa
 .hm-tools b{display:block;font-size:20px;font-weight:550;letter-spacing:-.02em}
 .hm-tools span{color:var(--dim);font-size:16px}
 .hm-tools a:hover b{color:var(--ice)}
+.hm-orgs{border-top:1px solid var(--line);column-gap:32px}
+.hm-orgs a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;border-bottom:1px solid var(--line)}
+.hm-orgs a:hover{color:var(--ice)}
+.hm-orgs b{font-weight:550;font-variant-numeric:tabular-nums}
+.hm-orgs+p{margin-top:20px;max-width:62ch;color:var(--dim);font-size:16px}
 .hm-faq details{border-top:1px solid var(--line)}
 .hm-faq details:last-child{border-bottom:1px solid var(--line)}
 .hm-faq summary{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px 0;cursor:pointer;list-style:none}
@@ -215,7 +220,7 @@ html.dark .hm-prose .task-list-item input:checked{background-image:url("data:ima
 @media(min-width:768px){.hm-pager .is-next{grid-column:2}}
 @media(min-width:960px){
   .hm-doc{grid-template-columns:232px minmax(0,1fr)}
-  .hm-side{position:sticky;top:65px;align-self:start;max-height:calc(100vh - 65px);overflow:auto;margin:0;padding:24px 0 40px;border:0;scrollbar-width:thin}
+  .hm-side{position:sticky;top:65px;align-self:start;max-height:calc(100vh - 65px);overflow:auto;margin:0;padding:50px 0 40px;border:0;scrollbar-width:thin}
   .hm-side-btn{display:none!important}
   .js .hm-nav:not(.is-open){display:block}
   .hm-nav p:first-child{padding-top:0}

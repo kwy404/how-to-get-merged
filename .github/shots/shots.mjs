@@ -96,7 +96,8 @@ for (const [engine, type] of [['chromium', chromium], ['webkit', webkit]].filter
       for (const [k, s] of [['home', ''], ['doc', sample[2]], ['checklist', 'checklist/'], ['cases', 'case-studies/']]) {
         if (l.code !== 'en' && k !== 'home' && k !== 'doc') continue
         await p.goto(HOST + BASE + l.path + s, { waitUntil: 'load' })
-        await p.waitForTimeout(500)
+        await p.waitForTimeout(400)
+        await p.evaluate(() => { document.querySelectorAll('img[loading=lazy]').forEach(i => { i.loading = 'eager' }); return Promise.all([...document.images].map(i => i.decode().catch(() => {}))) })
         await p.screenshot({ path: `out/${engine}-${l.code}-${k}-${width}-${colorScheme}.png`, fullPage: k === 'home' || k === 'doc' })
       }
     }
@@ -151,7 +152,7 @@ const ok = (name, v) => { if (!v) bad.push('behavior: ' + name) }
   await p.waitForTimeout(400)
   ok('search', await p.locator('.hm-result').count() > 1)
   await p.screenshot({ path: 'out/state-search.png' })
-  await p.keyboard.press('ArrowDown'); await p.keyboard.press('Enter'); await p.waitForLoadState()
+  await p.keyboard.press('ArrowDown'); await p.keyboard.press('Enter'); await p.waitForURL(/guide|checklist/, { timeout: 5000 }).catch(() => {})
   ok('search opens a page', p.url() !== HOST + BASE)
   await p.locator('header button[aria-pressed]').click()
   ok('theme', await p.evaluate(() => getComputedStyle(document.documentElement).colorScheme === 'dark' && document.querySelector('meta[name=color-scheme]').content === 'dark'))

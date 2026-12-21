@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-**English**
+**English** · [Português](translations/pt-BR/what-not-to-do.md)
 
 <!-- nav:end -->
 

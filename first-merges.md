@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-**English**
+**English** · [Português](translations/pt-BR/first-merges.md)
 
 <!-- nav:end -->
 

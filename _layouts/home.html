@@ -41,6 +41,11 @@ layout: default
     <ul class="hm-tools grid md:grid-cols-2">{% for p in site.data.pages %}{% if p.group == 'tools' or p.group == 'community' %}<li><a href="{{ base }}{{ p.slug }}"><b>{{ T.pages[p.key].label }}</b><span>{{ T.pages[p.key].desc }}</span></a></li>{% endif %}{% endfor %}</ul>
   </div></section>
   <section class="hm-sec"><div class="hm-wrap hm-split">
+    <h2 id="{{ H.proj_h | slugify }}">{{ H.proj_h }}</h2>
+    <div><ul class="hm-orgs grid grid-cols-2">{% for t in S.top %}<li><a href="https://github.com/search?q=author%3Akwy404+is%3Apr+is%3Amerged+is%3Apublic+user%3A{{ t.owner }}&amp;type=pullrequests"><span>{{ t.owner }}</span><b>{{ t.n }}</b></a></li>{% endfor %}</ul>
+    <p>{{ H.type_p }}</p></div>
+  </div></section>
+  <section class="hm-sec"><div class="hm-wrap hm-split">
     <h2>{{ H.faq_h }}</h2>
     <div class="hm-faq">{% for f in T.faq %}{% assign answer = f[1] %}<details{% if forloop.first %} open{% endif %}><summary><h3>{{ f[0] }}</h3>{% include icon.html n='chevron-down' %}</summary><p>{% include fill.html s=answer %}</p></details>{% endfor %}</div>
   </div></section>

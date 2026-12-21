@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-**English**
+**English** · [Português](../translations/pt-BR/guide/07-respond-to-code-review.md)
 
 <!-- nav:end -->
 

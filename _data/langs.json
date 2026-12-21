@@ -3,5 +3,10 @@
   "code": "en",
   "name": "English",
   "path": ""
+ },
+ {
+  "code": "pt-BR",
+  "name": "Português",
+  "path": "pt-br/"
  }
 ]

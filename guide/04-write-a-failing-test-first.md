@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-**English**
+**English** · [Português](../translations/pt-BR/guide/04-write-a-failing-test-first.md)
 
 <!-- nav:end -->
 

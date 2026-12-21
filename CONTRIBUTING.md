@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-**English**
+**English** · [Português](translations/pt-BR/CONTRIBUTING.md)
 
 <!-- nav:end -->
 

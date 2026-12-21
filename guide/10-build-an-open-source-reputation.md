@@ -1,6 +1,6 @@
 <!-- nav:start -->
 
-**English**
+**English** · [Português](../translations/pt-BR/guide/10-build-an-open-source-reputation.md)
 
 <!-- nav:end -->
 
