@@ -1,0 +1,170 @@
+{
+ "counted_on": "2026-12-21",
+ "merged": 268,
+ "repos": 121,
+ "owners": 80,
+ "closed_unmerged": 37,
+ "superseded": 12,
+ "carried": 5,
+ "median_lines": 21,
+ "upto50": 214,
+ "with_tests": 253,
+ "median_files": 2,
+ "types": {
+  "fix": 254,
+  "feat": 7,
+  "docs": 4,
+  "types": 2,
+  "test": 1
+ },
+ "top": [
+  {
+   "owner": "google",
+   "n": 40,
+   "repos": [
+    "budoux",
+    "bumble",
+    "comprehensive-rust",
+    "mobly",
+    "model-viewer",
+    "sentencepiece",
+    "wireit"
+   ]
+  },
+  {
+   "owner": "web-infra-dev",
+   "n": 25,
+   "repos": [
+    "midscene",
+    "modern.js",
+    "rsbuild",
+    "rsdoctor",
+    "rslib",
+    "rspress",
+    "rstest"
+   ]
+  },
+  {
+   "owner": "microsoft",
+   "n": 18,
+   "repos": [
+    "debugpy",
+    "playwright-python",
+    "rushstack",
+    "typespec",
+    "vscode-eslint",
+    "vscode-js-debug",
+    "vscode-json-languageservice",
+    "vscode-languageserver-node",
+    "vscode-python-environments"
+   ]
+  },
+  {
+   "owner": "apple",
+   "n": 11,
+   "repos": [
+    "embedding-atlas",
+    "pkl",
+    "swift-collections"
+   ]
+  },
+  {
+   "owner": "mozilla",
+   "n": 11,
+   "repos": [
+    "pdf.js",
+    "pontoon",
+    "rhino"
+   ]
+  },
+  {
+   "owner": "react",
+   "n": 8,
+   "repos": [
+    "metro",
+    "yoga"
+   ]
+  },
+  {
+   "owner": "uber",
+   "n": 8,
+   "repos": [
+    "h3",
+    "h3-js",
+    "h3-py"
+   ]
+  },
+  {
+   "owner": "capitalone",
+   "n": 6,
+   "repos": [
+    "datacompy"
+   ]
+  },
+  {
+   "owner": "dgadelha",
+   "n": 6,
+   "repos": [
+    "Portugol-Webstudio"
+   ]
+  },
+  {
+   "owner": "github",
+   "n": 6,
+   "repos": [
+    "gitignore",
+    "markdown-toolbar-element",
+    "relative-time-element"
+   ]
+  },
+  {
+   "owner": "meta",
+   "n": 6,
+   "repos": [
+    "hyperion",
+    "lexical",
+    "prophet",
+    "zstd"
+   ]
+  },
+  {
+   "owner": "aws",
+   "n": 5,
+   "repos": [
+    "aws-sdk-pandas"
+   ]
+  },
+  {
+   "owner": "cloudflare",
+   "n": 5,
+   "repos": [
+    "chanfana"
+   ]
+  },
+  {
+   "owner": "Netflix",
+   "n": 4,
+   "repos": [
+    "spectator-py"
+   ]
+  },
+  {
+   "owner": "nextlevelbuilder",
+   "n": 4,
+   "repos": [
+    "ui-ux-pro-max-skill"
+   ]
+  },
+  {
+   "owner": "vuejs",
+   "n": 4,
+   "repos": [
+    "core",
+    "eslint-plugin-vue",
+    "router",
+    "vitepress"
+   ]
+  }
+ ],
+ "query": "https://github.com/search?q=author%3Akwy404+is%3Apr+is%3Amerged+is%3Apublic+-user%3Akwy404+-user%3Apedrogbraz+-user%3AZeromeia22+-user%3Ahadouken-gamecenter&type=pullrequests"
+}
