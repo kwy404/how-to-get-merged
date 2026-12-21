@@ -252,7 +252,6 @@ def config(version):
            'readme_index:', '  enabled: false',
            'relative_links:', '  enabled: true', '  collections: false',
            'titles_from_headings:', '  enabled: true', '  strip_title: false',
-           'twitter:', '  card: summary_large_image',
            'include:']
     for l in LANGS:
         for n in ('README.md', 'CONTRIBUTING.md'):

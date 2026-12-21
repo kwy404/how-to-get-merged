@@ -25,8 +25,6 @@ relative_links:
 titles_from_headings:
   enabled: true
   strip_title: false
-twitter:
-  card: summary_large_image
 include:
   - README.md
   - CONTRIBUTING.md
